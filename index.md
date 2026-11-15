@@ -4,7 +4,7 @@ title: JAIB privacy policy
 
 # JAIB privacy policy
 
-Last updated: 6 November 2026 (beta).
+Last updated: 15 November 2026 (beta).
 
 ## In short
 
@@ -60,6 +60,9 @@ phone unless you choose to send or save it somewhere. JAIB's own small server is
 - If you turn on "Help improve the Assistant" (off unless you turn it on): each request you typed, what the Assistant
   understood and what you saved, so you can export it yourself to help train the Assistant. It stays on the phone,
   encrypted, until you export or clear it.
+- If JAIB closes because of an error, a note of where in its code that happened (the names of JAIB's parts and line
+  numbers), never your amounts, names or messages. It stays on the phone. The next time you open JAIB, Home says that it
+  closed and that nothing was lost; the note is only sent if you choose Send diagnostics, and Dismiss deletes it.
 - Everything is encrypted on the phone with a key protected by Android's hardware keystore.
 - If you add a JAIB widget to your home screen, it shows your net worth or recent payments there, outside JAIB's lock, to
   anyone who can see your screen. Hide amounts hides the figures. Remove the widget to stop.
@@ -78,7 +81,8 @@ phone unless you choose to send or save it somewhere. JAIB's own small server is
     usage for the scanner and device information such as the phone's maker, model and Android version (never the
     code; Google does not pass it on), declared in Play's Data safety form;
   - send a "wrong result" report or diagnostics (which include how far you got setting up JAIB, as days since
-    install, and how many balances JAIB's weekly self-check corrected, as a count) from your own email app, to the
+    install, how many balances JAIB's weekly self-check corrected, as a count, and where in its code JAIB last closed
+    because of an error, if it did) from your own email app, to the
     JAIB team (ahmadsefik463@gmail.com).
     You see exactly what is sent first and can untick any message. Messages, including bank and wallet emails JAIB
     read from your Gmail, are sent only as templates: the bank's
