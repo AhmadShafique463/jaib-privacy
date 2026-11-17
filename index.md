@@ -4,7 +4,9 @@ title: JAIB privacy policy
 
 # JAIB privacy policy
 
-Last updated: 15 November 2026 (beta).
+Also at [jaib.pk/privacy](https://jaib.pk/privacy/).
+
+Last updated: 17 November 2026 (beta).
 
 ## In short
 
@@ -33,7 +35,9 @@ phone unless you choose to send or save it somewhere. JAIB's own small server is
   can never be switched on. Switch an app off to stop at once; payments already recorded stay.
 - **A message you paste or share to JAIB.** It is read on the phone and waits in your Review Inbox for you to check. JAIB
   never adds it by itself.
-- **Gmail, if you connect it (optional), for each address you connect.** JAIB asks Gmail only for emails from the
+- **Gmail, for the Google account you sign in with and each address you add.** JAIB asks you to sign in with Google
+  when you first open it (demo mode and a second phone do not need it), and that sign-in is how it connects your Gmail;
+  you can add more addresses in Sources. JAIB asks Gmail only for emails from the
   senders on its list: banks, wallets, the shops and services that send payment receipts, the utilities, phone and
   internet companies and brokers that send bills and confirmations, and any sender you add yourself in Sources >
   Senders you add (an email address or a domain, never a whole public mail domain such as gmail.com; remove it there
